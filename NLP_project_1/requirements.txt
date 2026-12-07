@@ -1,0 +1,9 @@
+nltk
+pandas
+numpy
+matplotlib
+scikit-learn
+kagglehub
+ipykernel
+streamlit
+emoji
