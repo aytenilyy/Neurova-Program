@@ -7,3 +7,5 @@ kagglehub
 ipykernel
 streamlit
 emoji
+pickle
+joblib
